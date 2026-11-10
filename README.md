@@ -1,14 +1,6 @@
 # Enhancify
 
-Company website for Enhancify Private Limited — an Indian software company.
+Static company page. No build step. Files live in `public/`; deploy with `npx wrangler deploy`.
 
-Site: [enhancify.in](https://enhancify.in)
-
-## Local
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000).
+- `index.html` home
+- `apps/*/privacy/` app privacy policies (direct links only, not linked from the site)
