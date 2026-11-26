@@ -1,5 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
+  // Static site in ./public, deployed by Cloudflare Workers Builds on push to master (npx wrangler deploy).
   "name": "enhancify",
   "compatibility_date": "2026-11-01",
   "assets": {
